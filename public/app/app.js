@@ -22,6 +22,7 @@
     ['snoek', 'Snoek'],
     ['roosterkoek', 'Roosterkoek'],
     ['pap-en-sous', 'Pap en sous'],
+    ['chakalaka', 'Chakalaka'],
     ['monkey-gland-sauce', 'Monkey gland sauce'],
     ['potato-bake', 'Potato bake'],
     ['potbrood', 'Potbrood'],
@@ -342,7 +343,7 @@
 
   var SAVE_URLS = ['/recipes/', '/cuts/', '/fire/', '/assets/photos/fire.webp', '/assets/photos/recipes.webp', '/assets/diagrams/fire-stages.svg']
     .concat(RECIPES.map(function (r) { return '/recipes/' + r[0] + '/'; }))
-    .concat(RECIPES.filter(function (r) { return r[0] !== 'snoek' && r[0] !== 'rump-steak' && r[0] !== 'spatchcock-chicken'; }).map(function (r) { return '/assets/photos/' + r[0] + '.webp'; }));
+    .concat(RECIPES.filter(function (r) { return r[0] !== 'snoek' && r[0] !== 'rump-steak' && r[0] !== 'spatchcock-chicken' && r[0] !== 'chakalaka'; }).map(function (r) { return '/assets/photos/' + r[0] + '.webp'; }));
 
   document.getElementById('saveBtn').addEventListener('click', function () {
     var btn = document.getElementById('saveBtn');

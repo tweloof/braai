@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://braai.co.za/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority>
+    <loc>https://braai.co.za/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/"/>
   </url>
   <url>
-    <loc>https://braai.co.za/what-is-a-braai/</loc><lastmod>2026-12-01</lastmod><priority>0.95</priority>
+    <loc>https://braai.co.za/what-is-a-braai/</loc><lastmod>2026-12-08</lastmod><priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/what-is-a-braai/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/what-is-a-braai/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/what-is-a-braai/"/>
@@ -22,14 +22,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/fire/"/>
   </url>
     <url>
-    <loc>https://braai.co.za/cuts/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority>
+    <loc>https://braai.co.za/cuts/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/cuts/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/cuts/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/cuts/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/cuts/"/>
   </url>
     <url>
-    <loc>https://braai.co.za/recipes/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority>
+    <loc>https://braai.co.za/recipes/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/recipes/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/recipes/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/recipes/"/>
@@ -50,7 +50,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/gear/"/>
   </url>
     <url>
-    <loc>https://braai.co.za/braaictionary/</loc><lastmod>2026-11-17</lastmod><priority>0.85</priority>
+    <loc>https://braai.co.za/braaictionary/</loc><lastmod>2026-12-08</lastmod><priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/braaictionary/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/braaictionary/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/braaictionary/"/>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://braai.co.za/braai-day/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/braai-day/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/braai-day/"/>
@@ -86,7 +86,7 @@
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/tonight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/tonight/"/>
   </url>
-  <url><loc>https://braai.co.za/app/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://braai.co.za/app/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/boerewors-rolls/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/braaibroodjies/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/lamb-tjops/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
@@ -99,6 +99,7 @@
   <url><loc>https://braai.co.za/recipes/snoek/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/roosterkoek/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/pap-en-sous/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://braai.co.za/recipes/chakalaka/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/monkey-gland-sauce/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/potato-bake/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
   <url><loc>https://braai.co.za/recipes/potbrood/</loc><lastmod>2026-10-06</lastmod><priority>0.8</priority></url>
@@ -112,7 +113,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/contribute/"/>
   </url>
   <url>
-    <loc>https://braai.co.za/af/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority>
+    <loc>https://braai.co.za/af/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/"/>
@@ -141,7 +142,7 @@
   </url>
   <url>
     <loc>https://braai.co.za/af/braai-day/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/braai-day/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/braai-day/"/>
@@ -156,7 +157,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/contribute/"/>
   </url>
   <url>
-    <loc>https://braai.co.za/zu/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority>
+    <loc>https://braai.co.za/zu/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/"/>
@@ -185,7 +186,7 @@
   </url>
   <url>
     <loc>https://braai.co.za/zu/braai-day/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/braai-day/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/braai-day/"/>
@@ -214,14 +215,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/cuts/"/>
   </url>
   <url>
-    <loc>https://braai.co.za/af/recipes/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority>
+    <loc>https://braai.co.za/af/recipes/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/recipes/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/recipes/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/recipes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://braai.co.za/recipes/"/>
   </url>
   <url>
-    <loc>https://braai.co.za/zu/recipes/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority>
+    <loc>https://braai.co.za/zu/recipes/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://braai.co.za/recipes/"/>
     <xhtml:link rel="alternate" hreflang="af" href="https://braai.co.za/af/recipes/"/>
     <xhtml:link rel="alternate" hreflang="zu" href="https://braai.co.za/zu/recipes/"/>

@@ -95,8 +95,8 @@
   <div class="wrap">
     <a class="viral-card" href="/braai-index/">
       <span class="overline">National Braai Index</span>
-      <b id="idxTeaser">R645.18 excluding braai salt</b>
-      <span class="vsub">Latest published family fire, basket v2, incomplete. Not like-for-like with R694.17, because braai salt was not on the shelf. Like-for-like excluding salt: R644.18 to R645.18, up R1.00. Not a shop.</span>
+      <b id="idxTeaser">R696.88 excluding rolls</b>
+      <span class="vsub">Latest published family fire, basket v2, incomplete. Rolls were not on the shelf on 10 December 2026, so the family total is not published. Not like-for-like with the week of 30 November – 6 December 2026, which was missing braai salt. Like-for-like excluding rolls and braai salt: R620.19 to R646.89, up R26.70. Not a shop.</span>
     </a>
     <a class="viral-card" href="/tonight/">
       <span class="overline">Tonight</span>
@@ -266,6 +266,7 @@
     var el = document.getElementById('idxTeaser');
     if (!el) return;
     if (d.complete && d.total_zar != null) el.textContent = 'R' + Number(d.total_zar).toFixed(2);
+    else if (d.total_excluding_rolls_zar != null) el.textContent = 'R' + Number(d.total_excluding_rolls_zar).toFixed(2) + ' excluding rolls';
     else if (d.total_excluding_salt_zar != null) el.textContent = 'R' + Number(d.total_excluding_salt_zar).toFixed(2) + ' excluding braai salt';
     else el.textContent = 'R—';
   }).catch(function () {});

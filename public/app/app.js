@@ -153,9 +153,11 @@
     var complete = !!(fam && fam.complete && fam.total_zar != null);
     var budgetGap = !!(d.tiers && d.tiers.budget && d.tiers.budget.total_zar == null && d.tiers.budget.confirmed_zar == null);
     var highGap = !!(d.tiers && d.tiers.high_end && d.tiers.high_end.total_zar == null && d.tiers.high_end.confirmed_zar == null);
-    var excl = (d.total_excluding_salt_zar != null && isFinite(Number(d.total_excluding_salt_zar)))
-      ? 'R' + Number(d.total_excluding_salt_zar).toFixed(2) + ' excluding braai salt'
-      : null;
+    var exclRolls = (d.total_excluding_rolls_zar != null && isFinite(Number(d.total_excluding_rolls_zar)));
+    var exclSalt = (d.total_excluding_salt_zar != null && isFinite(Number(d.total_excluding_salt_zar)));
+    var exclTail = exclRolls ? ' excluding rolls' : (exclSalt ? ' excluding braai salt' : '');
+    var exclAmount = exclRolls ? d.total_excluding_rolls_zar : (exclSalt ? d.total_excluding_salt_zar : null);
+    var excl = exclAmount != null ? 'R' + Number(exclAmount).toFixed(2) + exclTail : null;
     var el = document.getElementById('idxRand');
     el.textContent = complete ? rand(fam.total_zar) : (excl || 'R\u2014');
     var week = document.getElementById('idxWeek');
@@ -165,7 +167,7 @@
     week.textContent = (d.week_label || 'Latest published') + ' \u00b7 basket ' + (d.basket || 'v2') + status;
     var beerEl = document.getElementById('idxBeer');
     if (beer && beer.total_zar != null) beerEl.textContent = 'With a 6-pack of lager: ' + rand(beer.total_zar);
-    else if (beer && beer.confirmed_zar != null) beerEl.textContent = 'With a 6-pack of lager: ' + rand(beer.confirmed_zar) + ' excluding braai salt';
+    else if (beer && beer.confirmed_zar != null) beerEl.textContent = 'With a 6-pack of lager: ' + rand(beer.confirmed_zar) + exclTail;
     else beerEl.textContent = '';
     function money(n) {
       if (n == null || n === '') return null;
@@ -177,7 +179,7 @@
       var published = money(tier.total_zar);
       if (published != null) return name + ' ' + published;
       var confirmed = money(tier.confirmed_zar);
-      if (confirmed != null) return name + ' ' + confirmed + ' excluding braai salt';
+      if (confirmed != null) return name + ' ' + confirmed + exclTail;
       return name + ': gap';
     }
     var tiers = document.getElementById('idxTiers');
@@ -187,7 +189,9 @@
     tiers.textContent = parts.join(' \u00b7 ');
     var live = document.getElementById('idxLive');
     if (!complete && excl) {
-      live.textContent = 'Braai salt was not on the shelf, so the family total is not published. This is the confirmed total excluding braai salt. Not a shop.';
+      live.textContent = exclRolls
+        ? 'Rolls were not on the shelf on 10 December 2026, so the family total is not published. This is the confirmed total excluding rolls. Not a shop.'
+        : 'Braai salt was not on the shelf, so the family total is not published. This is the confirmed total excluding braai salt. Not a shop.';
     } else if (!complete) {
       live.textContent = 'The shareable number waits until every basket line has a public price. We do not fill a gap.';
     } else if (fromCache) {

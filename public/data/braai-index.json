@@ -2,28 +2,28 @@
  "id": "braai-index-v2",
  "label": "National Braai Index",
  "basket": "v2",
- "week_start": "2026-12-14",
- "week_label": "14 – 20 December 2026",
- "as_of_range": "17 December 2026",
- "source": "Checkers Sixty60 shelf read, 17 December 2026",
+ "week_start": "2026-12-21",
+ "week_label": "21 – 27 December 2026",
+ "as_of_range": "24 December 2026",
+ "source": "Checkers Sixty60 shelf read, 24 December 2026",
  "currency": "ZAR",
  "complete": true,
- "total_zar": 716.87,
- "confirmed_zar": 716.87,
- "total_excluding_rolls_zar": 694.88,
+ "total_zar": 728.87,
+ "confirmed_zar": 728.87,
+ "total_excluding_rolls_zar": 706.88,
  "variants": {
   "family": {
    "label": "The family braai",
-   "total_zar": 716.87,
+   "total_zar": 728.87,
    "complete": true
   },
   "with_beer": {
    "label": "With a 6-pack of lager",
-   "total_zar": 821.86,
+   "total_zar": 833.86,
    "complete": true
   }
  },
- "meat_subtotal_zar": 299.98,
+ "meat_subtotal_zar": 309.98,
  "sections": [
   "Meat",
   "Fire",
@@ -39,7 +39,7 @@
    "qty": "1 kg",
    "zar": 110.00,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "note": "Per-kilogram price of the listed Value Pack (1000g–1200g). The shelf showed an estimated R132.00 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
   },
   {
@@ -47,10 +47,10 @@
    "name": "Pork loin chops, bone-in",
    "product": "Pork Loin Chops (300g-500g)",
    "qty": "1 kg",
-   "zar": 119.99,
+   "zar": 129.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
-   "note": "Per-kilogram price of the listed (300g–500g) pack. The shelf showed an estimated R59.99 for a pack in that weight range. The per-kilogram price is the one used."
+   "as_of": "2026-12-24",
+   "note": "Per-kilogram price of the listed (300g–500g) pack. The shelf showed an estimated R64.99 for a pack in that weight range. The per-kilogram price is the one used."
   },
   {
    "section": "Meat",
@@ -59,7 +59,7 @@
    "qty": "1 kg",
    "zar": 69.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "note": "Per-kilogram price of the listed 8-piece braai pack (1000g–2000g). The shelf showed an estimated R139.97 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
   },
   {
@@ -69,7 +69,7 @@
    "qty": "4 kg bag",
    "zar": 64.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "note": "Single-bag shelf price. Buy 2 for R120 was listed (ends 14 February 2027); the basket buys one, so that deal is not applied."
   },
   {
@@ -79,7 +79,7 @@
    "qty": "12 pack",
    "zar": 27.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "note": "Single-pack shelf price. Buy 2 and save R12 was listed (ends 14 February 2027); the basket buys one, so that deal is not applied."
   },
   {
@@ -89,7 +89,7 @@
    "qty": "1 box",
    "zar": 1.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-24"
   },
   {
    "section": "Sides",
@@ -98,8 +98,8 @@
    "qty": "6 pack",
    "zar": 21.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
-   "note": "Promotional shelf price. Was R24.99; the SAVE deal ends 27 December 2026. The live price is the one used. The page showed an OUT OF STOCK badge, and Add to Basket was still shown. The product page loaded again on 17 December 2026."
+   "as_of": "2026-12-24",
+   "note": "Promotional shelf price. Was R24.99; the SAVE deal ends 27 December 2026. The listed price is the one used. The page showed an OUT OF STOCK badge, and Add to Basket was disabled. The product page loaded on 24 December 2026."
   },
   {
    "section": "Sides",
@@ -108,7 +108,7 @@
    "qty": "500 g tub",
    "zar": 69.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "note": "Single-tub shelf price. Buy 2 and save 20% was listed (ends 27 December 2026); the basket buys one, so that deal is not applied."
   },
   {
@@ -116,9 +116,9 @@
    "name": "Sweetcorn",
    "product": "Sweetcorn 4s",
    "qty": "4 cobs",
-   "zar": 34.99,
+   "zar": 36.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-24"
   },
   {
    "section": "Sides",
@@ -127,7 +127,7 @@
    "qty": "410 g tin",
    "zar": 25.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-24"
   },
   {
    "section": "Extras",
@@ -136,7 +136,7 @@
    "qty": "400 g",
    "zar": 49.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "note": "Single-pack shelf price. Buy 2 for R85 was listed (ends 10 January 2027); the basket buys one, so that deal is not applied."
   },
   {
@@ -146,8 +146,8 @@
    "qty": "700 ml",
    "zar": 39.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
-   "note": "Single-bottle shelf price. Any 3 for R99 was listed (ends 27 December 2026); the basket buys one, so that deal is not applied."
+   "as_of": "2026-12-24",
+   "note": "Single-bottle shelf price. A bundle of ALL GOLD 700ml, Mrs H.S. Ball's Chutney 470g and C&B mayo/dressing 750g for R99 was listed (ends 27 December 2026); the basket buys one, so that deal is not applied."
   },
   {
    "section": "Extras",
@@ -156,7 +156,7 @@
    "qty": "5 m roll",
    "zar": 49.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-24"
   },
   {
    "section": "Drinks",
@@ -165,7 +165,7 @@
    "qty": "2 L",
    "zar": 28.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "note": "Single-bottle shelf price. Buy 3 for R69 was listed (ends 27 December 2026); the basket buys one, so that deal is not applied."
   },
   {
@@ -175,7 +175,7 @@
    "qty": "6 × 500 ml",
    "zar": 104.99,
    "store": "Checkers Sixty60 (online)",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-24",
    "variant": "with_beer",
    "note": "Only in the with-beer number, never in the family number."
   }
@@ -187,9 +187,9 @@
   "budget": {
    "label": "The budget braai",
    "complete": true,
-   "meat_zar": 284.98,
-   "total_zar": 701.87,
-   "with_beer_zar": 806.86,
+   "meat_zar": 294.98,
+   "total_zar": 713.87,
+   "with_beer_zar": 818.86,
    "meat": [
     {
      "name": "Boerewors",
@@ -197,17 +197,17 @@
      "qty": "1 kg",
      "zar": 110.00,
      "store": "Checkers Sixty60 (online)",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-24",
      "note": "Per-kilogram price of the listed Value Pack (1000g–1200g). The shelf showed an estimated R132.00 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
     },
     {
      "name": "Pork braai chops",
      "product": "Pork Braai Chops (700g-900g)",
      "qty": "1 kg",
-     "zar": 89.99,
+     "zar": 99.99,
      "store": "Checkers Sixty60 (online)",
-     "as_of": "2026-12-17",
-     "note": "Per-kilogram price of the listed (700g–900g) pack. The shelf showed an estimated R80.99 for a pack in that weight range. The per-kilogram price is the one used."
+     "as_of": "2026-12-24",
+     "note": "Per-kilogram price of the listed (700g–900g) pack. The shelf showed an estimated R89.99 for a pack in that weight range. The per-kilogram price is the one used."
     },
     {
      "name": "Chicken drumsticks & wings",
@@ -215,24 +215,24 @@
      "qty": "1 kg",
      "zar": 84.99,
      "store": "Checkers Sixty60 (online)",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-24",
      "note": "Per-kilogram price of the listed 16-piece pack (1100g–1300g). The shelf showed an estimated R110.48 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
     }
    ]
   },
   "classic": {
    "label": "The classic braai",
-   "meat_zar": 299.98,
-   "total_zar": 716.87,
-   "with_beer_zar": 821.86,
-   "note": "Meat lines are the itemised basket for the week of 14 – 20 December 2026."
+   "meat_zar": 309.98,
+   "total_zar": 728.87,
+   "with_beer_zar": 833.86,
+   "note": "Meat lines are the itemised basket for the week of 21 – 27 December 2026."
   },
   "high_end": {
    "label": "The high-end braai",
    "complete": true,
    "meat_zar": 589.98,
-   "total_zar": 1006.87,
-   "with_beer_zar": 1111.86,
+   "total_zar": 1008.87,
+   "with_beer_zar": 1113.86,
    "meat": [
     {
      "name": "Boerewors",
@@ -240,7 +240,7 @@
      "qty": "1 kg",
      "zar": 110.00,
      "store": "Checkers Sixty60 (online)",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-24",
      "note": "Per-kilogram price of the listed Value Pack (1000g–1200g). The shelf showed an estimated R132.00 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
     },
     {
@@ -249,7 +249,7 @@
      "qty": "1 kg",
      "zar": 239.99,
      "store": "Checkers Sixty60 (online)",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-24",
      "note": "Per-kilogram price of the listed (500g–700g) pack. The shelf showed an estimated R167.99 for a pack in that weight range. The per-kilogram price is the one used."
     },
     {
@@ -258,14 +258,282 @@
      "qty": "1 kg",
      "zar": 239.99,
      "store": "Checkers Sixty60 (online)",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-24",
      "note": "Per-kilogram price of the listed (350g–550g) pack. The shelf showed an estimated R131.99 for a pack in that weight range. The per-kilogram price is the one used."
     }
    ]
   }
  },
- "summary": "14 – 20 December 2026. Family R716.87. The week of 7 – 13 December 2026 did not publish a family total (SASKO Regular White Rolls 6 Pack was not found on the shelf on 10 December 2026; confirmed lines excluding rolls were R696.88). Like-for-like on lines present in both weeks, which is the latest published basket excluding rolls: R694.88 against R696.88, down R2.00. The only movement on those shared lines is sweetcorn, from R36.99 to R34.99. With a 6-pack of lager R821.86. Meat subtotal R299.98. Budget R701.87 (with beer R806.86). High-end R1006.87 (with beer R1111.86). Every line was priced. Rolls are the promotional price R21.99 (regular R24.99); the page showed an OUT OF STOCK badge on 17 December 2026 and the listed price is the one used. The last complete family total was R694.17 in the week of 23 – 29 November 2026, on a different set of line prices. Checkers Sixty60 shelf read, 17 December 2026.",
+ "summary": "21 – 27 December 2026. Family R728.87, up R12.00 from R716.87 the week of 14 – 20 December 2026. The movement is pork loin chops, from R119.99 per kg to R129.99 per kg, and sweetcorn, from R34.99 to R36.99. With a 6-pack of lager R833.86 (was R821.86). Meat subtotal R309.98. Budget R713.87 (with beer R818.86). High-end R1008.87 (with beer R1113.86). Every line was priced. Rolls are the promotional price R21.99 (regular R24.99); the page showed an OUT OF STOCK badge on 24 December 2026 and the listed price is the one used. Checkers Sixty60 shelf read, 24 December 2026.",
  "history": [
+  {
+   "id": "braai-index-v2",
+   "label": "National Braai Index",
+   "basket": "v2",
+   "week_start": "2026-12-14",
+   "week_label": "14 – 20 December 2026",
+   "as_of_range": "17 December 2026",
+   "source": "Checkers Sixty60 shelf read, 17 December 2026",
+   "currency": "ZAR",
+   "complete": true,
+   "total_zar": 716.87,
+   "confirmed_zar": 716.87,
+   "total_excluding_rolls_zar": 694.88,
+   "variants": {
+    "family": {
+     "label": "The family braai",
+     "total_zar": 716.87,
+     "complete": true
+    },
+    "with_beer": {
+     "label": "With a 6-pack of lager",
+     "total_zar": 821.86,
+     "complete": true
+    }
+   },
+   "meat_subtotal_zar": 299.98,
+   "sections": [
+    "Meat",
+    "Fire",
+    "Sides",
+    "Extras",
+    "Drinks"
+   ],
+   "items": [
+    {
+     "section": "Meat",
+     "name": "Boerewors",
+     "product": "Championship Boerewors Value Pack Beef & Pork Boerewors (1000g-1200g)",
+     "qty": "1 kg",
+     "zar": 110.00,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Per-kilogram price of the listed Value Pack (1000g–1200g). The shelf showed an estimated R132.00 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
+    },
+    {
+     "section": "Meat",
+     "name": "Pork loin chops, bone-in",
+     "product": "Pork Loin Chops (300g-500g)",
+     "qty": "1 kg",
+     "zar": 119.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Per-kilogram price of the listed (300g–500g) pack. The shelf showed an estimated R59.99 for a pack in that weight range. The per-kilogram price is the one used."
+    },
+    {
+     "section": "Meat",
+     "name": "Chicken braai pack",
+     "product": "Farmer's Choice Chicken 8 Piece Braai Pack (1000g-2000g)",
+     "qty": "1 kg",
+     "zar": 69.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Per-kilogram price of the listed 8-piece braai pack (1000g–2000g). The shelf showed an estimated R139.97 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
+    },
+    {
+     "section": "Fire",
+     "name": "Charcoal briquettes",
+     "product": "Bush Baby Charcoal Briquettes 4kg",
+     "qty": "4 kg bag",
+     "zar": 64.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Single-bag shelf price. Buy 2 for R120 was listed (ends 14 February 2027); the basket buys one, so that deal is not applied."
+    },
+    {
+     "section": "Fire",
+     "name": "Firelighters",
+     "product": "Checkers Housebrand Firelighters 12 Pack",
+     "qty": "12 pack",
+     "zar": 27.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Single-pack shelf price. Buy 2 and save R12 was listed (ends 14 February 2027); the basket buys one, so that deal is not applied."
+    },
+    {
+     "section": "Fire",
+     "name": "Matches",
+     "product": "Lion Safety Matches",
+     "qty": "1 box",
+     "zar": 1.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17"
+    },
+    {
+     "section": "Sides",
+     "name": "Braai rolls",
+     "product": "SASKO Regular White Rolls 6 Pack",
+     "qty": "6 pack",
+     "zar": 21.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Promotional shelf price. Was R24.99; the SAVE deal ends 27 December 2026. The live price is the one used. The page showed an OUT OF STOCK badge, and Add to Basket was still shown. The product page loaded again on 17 December 2026."
+    },
+    {
+     "section": "Sides",
+     "name": "Potato salad",
+     "product": "Simply Great Potato Salad 500g",
+     "qty": "500 g tub",
+     "zar": 69.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Single-tub shelf price. Buy 2 and save 20% was listed (ends 27 December 2026); the basket buys one, so that deal is not applied."
+    },
+    {
+     "section": "Sides",
+     "name": "Sweetcorn",
+     "product": "Sweetcorn 4s",
+     "qty": "4 cobs",
+     "zar": 34.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17"
+    },
+    {
+     "section": "Sides",
+     "name": "Chakalaka",
+     "product": "KOO Hot & Spicy Chakalaka 410g",
+     "qty": "410 g tin",
+     "zar": 25.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17"
+    },
+    {
+     "section": "Extras",
+     "name": "Braai salt",
+     "product": "Marina Sea Salt Braai Salt with Pepper 400g",
+     "qty": "400 g",
+     "zar": 49.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Single-pack shelf price. Buy 2 for R85 was listed (ends 10 January 2027); the basket buys one, so that deal is not applied."
+    },
+    {
+     "section": "Extras",
+     "name": "Tomato sauce",
+     "product": "ALL GOLD Tomato Sauce Bottle 700ml",
+     "qty": "700 ml",
+     "zar": 39.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Single-bottle shelf price. Any 3 for R99 was listed (ends 27 December 2026); the basket buys one, so that deal is not applied."
+    },
+    {
+     "section": "Extras",
+     "name": "Heavy-duty foil",
+     "product": "Checkers Housebrand Heavyweight Aluminium Foil 5m",
+     "qty": "5 m roll",
+     "zar": 49.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17"
+    },
+    {
+     "section": "Drinks",
+     "name": "Cooldrink",
+     "product": "Coca-Cola Original Taste Less Sugar Soft Drink 2L",
+     "qty": "2 L",
+     "zar": 28.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "note": "Single-bottle shelf price. Buy 3 for R69 was listed (ends 27 December 2026); the basket buys one, so that deal is not applied."
+    },
+    {
+     "section": "Drinks",
+     "name": "Lager (with-beer number only)",
+     "product": "Castle Lager Beer Cans 6 x 500ml",
+     "qty": "6 × 500 ml",
+     "zar": 104.99,
+     "store": "Checkers Sixty60 (online)",
+     "as_of": "2026-12-17",
+     "variant": "with_beer",
+     "note": "Only in the with-beer number, never in the family number."
+    }
+   ],
+   "comparables": [],
+   "method": "Basket v2 (from 31 August 2026) prices the whole fire, not just the meat: three kilos of meat (1 kg boerewors, 1 kg bone-in pork loin chops, 1 kg chicken braai pack), the fire itself (4 kg charcoal briquettes, firelighters, matches), the table (6 rolls, potato salad, sweetcorn, chakalaka), the extras (braai salt, tomato sauce, foil) and a 2-litre cooldrink. Two numbers are published: the family braai, and the same basket with a 6-pack of lager. Every line is a single confirmed public guest price with its citation — never an estimate, never an average, never a hole filled from last week. From v2, prices are confirmed on Checkers Sixty60's online shelf as shown to a guest with no store selected (that guest shelf can differ once a store is chosen); basket v1 was priced at the Vryheid shops, so v1's meat week (R254.98) and v2's meat subtotal (R294.97) are different surfaces, not a price movement. Promotional prices count — if the shelf says R59.49 on the shelf-read date, the braai costs R59.49, and the regular price is noted. A gap stays a gap until someone sends a price we can publish. From 31 August the index also publishes a budget and a high-end braai: the same fire, table and cooldrink, with only the meat block swapped — budget (boerewors, pork braai chops, chicken drumsticks & wings) and high-end (boerewors, rump steak, lamb loin chops). Their citations live in this page's source file alongside every other line.",
+   "gaps": [],
+   "tiers": {
+    "budget": {
+     "label": "The budget braai",
+     "complete": true,
+     "meat_zar": 284.98,
+     "total_zar": 701.87,
+     "with_beer_zar": 806.86,
+     "meat": [
+      {
+       "name": "Boerewors",
+       "product": "Championship Boerewors Value Pack Beef & Pork Boerewors (1000g-1200g)",
+       "qty": "1 kg",
+       "zar": 110.00,
+       "store": "Checkers Sixty60 (online)",
+       "as_of": "2026-12-17",
+       "note": "Per-kilogram price of the listed Value Pack (1000g–1200g). The shelf showed an estimated R132.00 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
+      },
+      {
+       "name": "Pork braai chops",
+       "product": "Pork Braai Chops (700g-900g)",
+       "qty": "1 kg",
+       "zar": 89.99,
+       "store": "Checkers Sixty60 (online)",
+       "as_of": "2026-12-17",
+       "note": "Per-kilogram price of the listed (700g–900g) pack. The shelf showed an estimated R80.99 for a pack in that weight range. The per-kilogram price is the one used."
+      },
+      {
+       "name": "Chicken drumsticks & wings",
+       "product": "Farmer's Choice Fresh Chicken 16 Piece Drumsticks & Wings (1100g-1300g)",
+       "qty": "1 kg",
+       "zar": 84.99,
+       "store": "Checkers Sixty60 (online)",
+       "as_of": "2026-12-17",
+       "note": "Per-kilogram price of the listed 16-piece pack (1100g–1300g). The shelf showed an estimated R110.48 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
+      }
+     ]
+    },
+    "classic": {
+     "label": "The classic braai",
+     "meat_zar": 299.98,
+     "total_zar": 716.87,
+     "with_beer_zar": 821.86,
+     "note": "Meat lines are the itemised basket for the week of 14 – 20 December 2026."
+    },
+    "high_end": {
+     "label": "The high-end braai",
+     "complete": true,
+     "meat_zar": 589.98,
+     "total_zar": 1006.87,
+     "with_beer_zar": 1111.86,
+     "meat": [
+      {
+       "name": "Boerewors",
+       "product": "Championship Boerewors Value Pack Beef & Pork Boerewors (1000g-1200g)",
+       "qty": "1 kg",
+       "zar": 110.00,
+       "store": "Checkers Sixty60 (online)",
+       "as_of": "2026-12-17",
+       "note": "Per-kilogram price of the listed Value Pack (1000g–1200g). The shelf showed an estimated R132.00 for a pack in that weight range, and a SAVE badge with no amount. The per-kilogram price is the one used."
+      },
+      {
+       "name": "Rump steak",
+       "product": "Steakhouse Classic Rump Beef Steak (500g-700g)",
+       "qty": "1 kg",
+       "zar": 239.99,
+       "store": "Checkers Sixty60 (online)",
+       "as_of": "2026-12-17",
+       "note": "Per-kilogram price of the listed (500g–700g) pack. The shelf showed an estimated R167.99 for a pack in that weight range. The per-kilogram price is the one used."
+      },
+      {
+       "name": "Lamb loin chops",
+       "product": "Lamb Loin Chops (350g-550g)",
+       "qty": "1 kg",
+       "zar": 239.99,
+       "store": "Checkers Sixty60 (online)",
+       "as_of": "2026-12-17",
+       "note": "Per-kilogram price of the listed (350g–550g) pack. The shelf showed an estimated R131.99 for a pack in that weight range. The per-kilogram price is the one used."
+      }
+     ]
+    }
+   },
+   "summary": "14 – 20 December 2026. Family R716.87. The week of 7 – 13 December 2026 did not publish a family total (SASKO Regular White Rolls 6 Pack was not found on the shelf on 10 December 2026; confirmed lines excluding rolls were R696.88). Like-for-like on lines present in both weeks, which is the latest published basket excluding rolls: R694.88 against R696.88, down R2.00. The only movement on those shared lines is sweetcorn, from R36.99 to R34.99. With a 6-pack of lager R821.86. Meat subtotal R299.98. Budget R701.87 (with beer R806.86). High-end R1006.87 (with beer R1111.86). Every line was priced. Rolls are the promotional price R21.99 (regular R24.99); the page showed an OUT OF STOCK badge on 17 December 2026 and the listed price is the one used. The last complete family total was R694.17 in the week of 23 – 29 November 2026, on a different set of line prices. Checkers Sixty60 shelf read, 17 December 2026."
+  },
   {
    "id": "braai-index-v2",
    "label": "National Braai Index",

@@ -35,6 +35,7 @@ jobs:
             [ -f "functions/api/$f" ] || { echo "::error::functions/api/$f missing"; exit 1; }
           done
           grep -q 'braai-vuur' wrangler.toml || { echo "::error::wrangler.toml lost the braai-vuur binding"; exit 1; }
+          grep -q 'SUBSCRIBERS' wrangler.toml || { echo "::error::wrangler.toml lost the SUBSCRIBERS binding"; exit 1; }
           node --check functions/api/subscribe.js
           node --check functions/api/vuur.js
           node --check functions/api/contribute.js

@@ -2,7 +2,9 @@
 // WebPage JSON-LD description drift from public/data/braai-index.json.
 // The expected sentences are built from that file's week_label and family
 // total, so a new published week cannot leave a stale snippet behind.
-// Also checks the weekly signup and the press line are still on the page.
+// Also checks the weekly signup, the press line, and the partner slot.
+// Weekly Index refreshes update the published numbers; they must leave
+// id="idxPartner" in place. The partner copy is not part of the meta match.
 
 const fs = require('fs');
 const path = require('path');
@@ -144,6 +146,7 @@ for (const page of pages) {
   if (!html.includes('name="email"')) fail(page.file + ' signup form is missing the email field');
   if (!html.includes(page.line)) fail(page.file + ' is missing the weekly Index line');
   if (!html.includes(page.press)) fail(page.file + ' is missing the press line');
+  if (!html.includes('id="idxPartner"')) fail(page.file + ' is missing the partner slot');
   if (!html.includes('mailto:lekker@braai.co.za?subject=Braai%20Index%20weekly')) {
     fail(page.file + ' is missing the mailto fallback (subject Braai Index weekly)');
   }

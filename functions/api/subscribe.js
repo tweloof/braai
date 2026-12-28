@@ -8,10 +8,10 @@
 //    with list=index) stores {email, lang, ts} in the KV binding SUBSCRIBERS
 //    when that binding exists. No Resend call, no third-party signup service.
 //
-// SUBSCRIBERS is a Pages project setting. It is not in wrangler.toml on
-// purpose. Create the namespace in the Cloudflare dashboard and bind it as
-// SUBSCRIBERS before this list stores anything. Until then an Index signup
-// gets 503 "Signup opening soon." and the page offers a mailto.
+// SUBSCRIBERS is declared in wrangler.toml (KV namespace
+// f1814aa1a63a495580f116a2381eef21). Wrangler deploys keep that binding.
+// If the binding is missing at runtime, an Index signup still gets 503
+// "Signup opening soon." and the page offers a mailto.
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 

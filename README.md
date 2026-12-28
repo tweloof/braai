@@ -20,7 +20,8 @@ National Braai Day is 24 September, Heritage Day, every year. In 2026 that was a
   (the Braai Letter via Resend, and the free weekly Index list in KV binding
   `SUBSCRIBERS` when that binding exists), `contribute.js` (community submissions).
 - `public/data/braai-index.json` — National Braai Index source file (basket v1).
-- `wrangler.toml` — Pages config + D1 binding (`VUUR_DB` → database `braai-vuur`).
+- `wrangler.toml` — Pages config + D1 binding (`VUUR_DB` → database `braai-vuur`)
+  and KV binding (`SUBSCRIBERS` → namespace `f1814aa1a63a495580f116a2381eef21`).
 - `public/_redirects` — **17 years of legacy backlinks. Never remove rules.**
 
 ## Deploying
@@ -29,10 +30,10 @@ Production deploys are made by the maintainer agent with wrangler after merges t
 (`npx wrangler pages deploy --branch=main` from the repo root — the Pages project uses
 direct upload, so this repo is the source of truth and wrangler is the ship lane). Secrets
 (`RESEND_API_KEY`) live as Pages project secrets, never in this repo.
-The weekly Index list stores `{email, lang, ts}` only after a KV namespace is
-created in the Cloudflare dashboard and bound as `SUBSCRIBERS` on the Pages
-project. That binding is not in `wrangler.toml`. Until it exists, Index signups
-get a 503 and the page points at lekker@braai.co.za.
+The weekly Index list stores `{email, lang, ts}` in the KV binding `SUBSCRIBERS`
+declared in `wrangler.toml`. Wrangler deploys keep that binding because
+`wrangler.toml` is the source of truth. If the binding is missing at runtime,
+Index signups get a 503 and the page points at lekker@braai.co.za.
 Do **not** deploy a partial tree — a static-only deploy kills the live API.
 
 ## The standing agents

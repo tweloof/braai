@@ -3,8 +3,11 @@
  * Fail if the National Braai Index grows a retailer product link again.
  *
  * The basket is a citation, not a shop. public/data/braai-index.json may
- * name the shelf read in plain text. It may not carry a product url, and
- * no public page may link a basket line (or anything else) to a retailer.
+ * name the shelf read in plain text. It may not carry a product url.
+ *
+ * Buying-guide pages may carry clearly disclosed affiliate links.
+ * Every other public page, the index JSON, and the /braai-index/ pages
+ * stay free of retailer URLs and hosts.
  */
 'use strict';
 
@@ -31,7 +34,10 @@ const RETAILER_HOSTS = [
   'dischem.co.za',
   'usave.co.za',
   'boxer.co.za',
-  'massmart.co.za'
+  'massmart.co.za',
+  'amazon.co.za',
+  'amazon.com',
+  'amzn.to'
 ];
 
 const LINK_KEYS = new Set([
@@ -55,10 +61,24 @@ const INDEX_PAGES = [
   'public/app/app.js'
 ];
 
+const BUYING_GUIDE_PAGES = new Set([
+  'public/gear/index.html',
+  'public/gear/braai-rooster/index.html',
+  'public/potjie/index.html',
+  'public/recipes/braaibroodjies/index.html'
+]);
+
+const INDEX_STRICT_FILES = new Set([
+  'public/data/braai-index.json',
+  'public/braai-index/index.html',
+  'public/af/braai-index/index.html',
+  'public/zu/braai-index/index.html'
+]);
+
 const errors = [];
 
 function rel(file) {
-  return path.relative(root, file);
+  return path.relative(root, file).split(path.sep).join('/');
 }
 
 function retailerHits(text) {
@@ -71,6 +91,10 @@ function retailerHits(text) {
   if (/href\s*=\s*["'][^"']*checkers\.co\.za/i.test(text)) hits.push('checkers.co.za href');
   if (/https?:\/\/(?:www\.)?checkers\.co\.za/i.test(text)) hits.push('checkers.co.za URL');
   return hits;
+}
+
+function hasAffiliateDisclosure(text) {
+  return /affiliate/i.test(text) && /disclos/i.test(text);
 }
 
 function walk(dir, acc) {
@@ -109,8 +133,23 @@ for (const dir of extraRoots) {
 for (const file of files) {
   if (!TEXT_EXT.has(path.extname(file).toLowerCase())) continue;
   const text = fs.readFileSync(file, 'utf8');
-  for (const hit of retailerHits(text)) {
-    errors.push(rel(file) + ' contains retailer ' + hit);
+  const hits = retailerHits(text);
+  if (!hits.length) continue;
+  const page = rel(file);
+  if (INDEX_STRICT_FILES.has(page) || page.indexOf('/braai-index/') !== -1) {
+    for (const hit of hits) {
+      errors.push(page + ' contains retailer ' + hit + ' (braai-index stays free of retailer links)');
+    }
+    continue;
+  }
+  if (BUYING_GUIDE_PAGES.has(page)) {
+    if (!hasAffiliateDisclosure(text)) {
+      errors.push(page + ' has a retailer link without a clear affiliate disclosure');
+    }
+    continue;
+  }
+  for (const hit of hits) {
+    errors.push(page + ' contains retailer ' + hit);
   }
 }
 
@@ -188,4 +227,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log('Retailer-link check passed (' + files.length + ' public files, no product urls).');
+console.log('Retailer-link check passed (' + files.length + ' public files, no undisclosed product urls).');

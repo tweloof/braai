@@ -9,3 +9,13 @@ compatibility_date = "2026-08-01"
 binding = "VUUR_DB"
 database_name = "braai-vuur"
 database_id = "1f639f7b-2e48-4d1a-b3c6-8db38429fab7"
+
+# Weekly National Braai Index email list (functions/api/subscribe.js).
+# wrangler.toml is the source of truth for Pages bindings: a dashboard-only
+# SUBSCRIBERS binding is dropped on the next wrangler deploy. Kept top-level
+# so production and preview both inherit it, and so VUUR_DB stays in place.
+# Pages treats env.production overrides as non-inheritable: scoping KV to
+# production would also require restating the D1 binding there.
+[[kv_namespaces]]
+binding = "SUBSCRIBERS"
+id = "f1814aa1a63a495580f116a2381eef21"

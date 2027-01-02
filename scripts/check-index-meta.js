@@ -3,7 +3,9 @@
 // WebPage JSON-LD description drift from public/data/braai-index.json.
 // Complete weeks use the family total. Incomplete weeks (total_zar null,
 // complete false) use honest wording and never invent a family total.
-// Also checks the weekly signup, the press line, and the partner slot.
+// Also checks the weekly signup, the press line, the partner slot, and
+// that the static basket lines match the JSON — including incomplete
+// weeks and missing prices, which stay gaps and never invent a price.
 //
 // Weekly refresh:
 //   node scripts/check-index-meta.js --print
@@ -265,7 +267,82 @@ function setElementText(html, id, text) {
   return html.replace(re, '$1' + text);
 }
 
-function writePage(file, page) {
+function htmlEsc(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+
+const BASKET_I18N = {
+  en: {
+    gap: 'Gap',
+    cite: 'Citation:',
+    sections: null,
+  },
+  af: {
+    gap: 'Gaping',
+    cite: 'Bron:',
+    sections: { Meat: 'Vleis', Fire: 'Vuur', Sides: 'Bykosse', Extras: 'Ekstras', Drinks: 'Drankies' },
+  },
+  zu: {
+    gap: 'Isikhala',
+    cite: 'Umthombo:',
+    sections: { Meat: 'Inyama', Fire: 'Umlilo', Sides: 'Okuhambisana', Extras: 'Okungeziwe', Drinks: 'Okuphuzwayo' },
+  },
+};
+
+function sectionLabel(sec, lang) {
+  const map = BASKET_I18N[lang] && BASKET_I18N[lang].sections;
+  return (map && map[sec]) || sec;
+}
+
+function pricedZar(n) {
+  if (n === null || typeof n === 'undefined' || n === '') return null;
+  if (!Number.isFinite(Number(n))) return null;
+  return money(n);
+}
+
+function basketLinesHtml(data, lang) {
+  const i18n = BASKET_I18N[lang] || BASKET_I18N.en;
+  const bySection = {};
+  (data.items || []).forEach(function (it) {
+    const sec = it.section || 'Basket';
+    (bySection[sec] = bySection[sec] || []).push(it);
+  });
+  const order = (data.sections && data.sections.length) ? data.sections : Object.keys(bySection);
+  return order.map(function (sec) {
+    const items = bySection[sec] || [];
+    if (!items.length) return '';
+    return '<li class="idx-sec"><strong>' + htmlEsc(sectionLabel(sec, lang)) + '</strong></li>' + items.map(function (it) {
+      const priceVal = pricedZar(it.zar);
+      const price = priceVal == null
+        ? '<span class="idx-gap-flag">' + htmlEsc(i18n.gap) + '</span>'
+        : '<b>' + htmlEsc(priceVal) + '</b>' + (it.qty ? '<span class="idx-per"> / ' + htmlEsc(it.qty) + '</span>' : '');
+      let cite = '';
+      if (priceVal != null && it.store) {
+        const shelf = 'Checkers Sixty60 shelf read, ' + (data.as_of_range || it.as_of || '');
+        cite = '<span class="idx-cite">' + htmlEsc(i18n.cite) + ' ' + htmlEsc(shelf) + '</span>';
+      }
+      let extra = it.product ? '<span class="idx-cite">' + htmlEsc(it.product) + '</span>' : '';
+      if (it.gap) extra += '<span class="idx-cite">' + htmlEsc(it.gap) + '</span>';
+      if (it.note) extra += '<span class="idx-cite">' + htmlEsc(it.note) + '</span>';
+      return '<li><div class="idx-line-top"><span>' + htmlEsc(it.name) + '</span>' + price + '</div>' + cite + extra + '</li>';
+    }).join('');
+  }).join('');
+}
+
+function idxLinesInner(html) {
+  const m = html.match(/<ul class="idx-lines" id="idxLines">([\s\S]*?)<\/ul>/);
+  return m ? m[1] : null;
+}
+
+function setIdxLines(html, inner) {
+  const re = /<ul class="idx-lines" id="idxLines">[\s\S]*?<\/ul>/;
+  if (!re.test(html)) throw new Error('missing #idxLines');
+  return html.replace(re, '<ul class="idx-lines" id="idxLines">' + inner + '</ul>');
+}
+
+function writePage(file, page, data) {
   let html = fs.readFileSync(file, 'utf8');
   html = html.replace(/<title>[^<]*<\/title>/, '<title>' + page.title + '</title>');
   html = setAttr(html, 'name', 'description', page.description);
@@ -276,7 +353,39 @@ function writePage(file, page) {
   html = setWebPageDescription(html, page.description);
   html = setElementText(html, 'idxRand', page.painted);
   html = setElementText(html, 'idxWeek', page.weekLine);
+  html = setIdxLines(html, basketLinesHtml(data, page.lang));
   fs.writeFileSync(file, html);
+}
+
+function incompleteBasketFixture() {
+  return {
+    as_of_range: '10 December 2026',
+    sections: ['Meat', 'Sides'],
+    items: [
+      { section: 'Meat', name: 'Boerewors', product: 'Championship Boerewors', qty: '1 kg', zar: 110, store: 'Checkers Sixty60 (online)' },
+      { section: 'Sides', name: 'Braai rolls', product: 'SASKO Regular White Rolls 6 Pack', qty: '6 pack', zar: null, store: 'Checkers Sixty60 (online)', note: 'Not found on the shelf. No substitute.' },
+    ],
+  };
+}
+
+function assertIncompleteBasketRenderer() {
+  const fixture = incompleteBasketFixture();
+  for (const lang of ['en', 'af', 'zu']) {
+    const html = basketLinesHtml(fixture, lang);
+    const gapWord = BASKET_I18N[lang].gap;
+    if (!html.includes(gapWord)) {
+      throw new Error('incomplete basket renderer did not mark a missing price as a gap (' + lang + ')');
+    }
+    if (!html.includes('R110.00')) {
+      throw new Error('incomplete basket renderer dropped a confirmed price (' + lang + ')');
+    }
+    if (/Braai rolls[\s\S]*R\d/.test(html)) {
+      throw new Error('incomplete basket renderer invented a price for a missing line (' + lang + ')');
+    }
+    if (/<a\b/i.test(html)) {
+      throw new Error('basket renderer wrote an anchor; basket lines must stay plain text');
+    }
+  }
 }
 
 function printMeta(meta) {
@@ -312,9 +421,16 @@ if (doPrint) {
 
 if (doWrite) {
   for (const page of meta.pages) {
-    writePage(path.join(pagesRoot, page.file), page);
+    writePage(path.join(pagesRoot, page.file), page, data);
   }
   console.log('Wrote Index metadata for ' + meta.week + (meta.complete ? ' ' + meta.familyTotal : ' incomplete'));
+}
+
+try {
+  assertIncompleteBasketRenderer();
+} catch (err) {
+  console.error('::error::' + err.message);
+  process.exit(1);
 }
 
 const stale = ['this week'];
@@ -401,6 +517,26 @@ for (const page of meta.pages) {
   }
   const weekLine = elementText(html, 'idxWeek') || '';
   if (!weekLine.includes(meta.week)) fail(page.file + ' visible week line does not include ' + meta.week);
+
+  const expectedBasket = basketLinesHtml(data, page.lang);
+  const actualBasket = idxLinesInner(html);
+  if (actualBasket == null) {
+    fail(page.file + ' is missing the static basket list #idxLines');
+  } else if (actualBasket !== expectedBasket) {
+    fail(page.file + ' static basket does not match braai-index.json');
+  }
+  if (actualBasket && /<a\b/i.test(actualBasket)) {
+    fail(page.file + ' static basket contains an anchor; basket lines must stay plain text');
+  }
+  if (!meta.complete) {
+    const missing = (data.items || []).filter(function (it) { return pricedZar(it.zar) == null; });
+    for (const it of missing) {
+      const gapWord = BASKET_I18N[page.lang].gap;
+      if (actualBasket && actualBasket.includes(htmlEsc(it.name)) && !actualBasket.includes(gapWord)) {
+        fail(page.file + ' missing price for ' + it.name + ' is not marked as a gap');
+      }
+    }
+  }
 }
 
 const thanks = [
